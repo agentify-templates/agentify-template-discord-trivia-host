@@ -1,0 +1,14 @@
+# Agentify starter: Discord trivia and game host (https://agentify.fyi/templates/discord-trivia-host)
+# runsOn: hostinger
+# channels: discord
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Discord trivia and game host"
+framework: openclaw
+config:
+  agentSlug: discord-trivia-host
+model:
+  provider: openai
+  modelId: gpt-4o-mini
+prompts:
+  system: ""
